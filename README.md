@@ -17,7 +17,7 @@ A minimal, beautiful single-page website for **Agartala Darpan** (আগরত�
 - **Type:** Bengali Daily Newspaper
 - **Published From:** Kunjaban Colony, P.O-Abhoynagar, Agartala, West Tripura, PIN-799005
 - **Email:** agtdarpan16@gmail.com
-- **Mobile:** +91 9774842294
+- **Mobile:** +91 9774228465
 - **Landline:** 0381 359 6723
 
 ## 🚀 Tech Stack
@@ -138,7 +138,7 @@ Deploy to Vercel, Netlify, or any Next.js hosting platform.
 ## 📞 Support
 
 - **Email:** agtdarpan16@gmail.com
-- **Mobile:** +91 9774842294
+- **Mobile:** +91 9774228465
 - **Landline:** 0381 359 6723
 
 ---

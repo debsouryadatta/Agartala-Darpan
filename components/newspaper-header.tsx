@@ -128,7 +128,7 @@ export default function NewspaperHeader() {
 
           {/* Editor Info */}
           <p className="font-inter text-sm md:text-base text-charcoal/70">
-            Published from: P.O-Abhoynagar, Agartala, West Tripura. PIN-799005 | Email: agtdarpan16@gmail.com | M: 9774842294 | Landline: 0381 359 6723
+            Published from: P.O-Abhoynagar, Agartala, West Tripura. PIN-799005 | Email: agtdarpan16@gmail.com | M: 9774228465 | Landline: 0381 359 6723
           </p>
 
           {/* Date */}

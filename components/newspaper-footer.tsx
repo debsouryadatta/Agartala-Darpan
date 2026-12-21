@@ -21,7 +21,7 @@ export default function NewspaperFooter() {
 
           {/* Main Footer Text */}
           <p className="font-inter text-sm text-charcoal/70">
-            © {currentYear} Agartala Darpan (আগরতলা দৰ্পণ) | Published from Kunjaban Colony, P.O-Abhoynagar, Agartala, West Tripura. PIN-799005 | Email: agtdarpan16@gmail.com | M: 9774842294
+            © {currentYear} Agartala Darpan (আগরতলা দৰ্পণ) | Published from Kunjaban Colony, P.O-Abhoynagar, Agartala, West Tripura. PIN-799005 | Email: agtdarpan16@gmail.com | M: 9774228465
           </p>
 
           {/* Links */}

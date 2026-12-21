@@ -135,10 +135,10 @@ export default function ContactSection() {
                     Phone
                   </h3>
                   <a
-                    href="tel:+919774842294"
+                    href="tel:+919774228465"
                     className="text-burgundy hover:underline font-inter"
                   >
-                    +91 9774842294 (Mobile) | 0381 359 6723 (Landline)
+                    +91 9774228465 (Mobile) | 0381 359 6723 (Landline)
                   </a>
                 </div>
               </div>
